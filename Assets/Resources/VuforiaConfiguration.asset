@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: VuforiaConfiguration
   m_EditorClassIdentifier: 
   vuforia:
-    vuforiaLicenseKey: 
+    vuforiaLicenseKey: AbTnYf//////AAABmavzYu6woUL1l3eCWzJga1M+RNbrcIfYoeDMXiPQxsZvxbVQTqw1VlSXoJGVImyAbA4zItwpPaR466QCYjQSxlA/qbYM4HsGS2deooENKYsGY4goTF8tOB6HOrDI0j9tnXk0EBoOyys/eFvlPVdRWfVADYvG4SsNB1yRKLMSD3vk2MCTHZ3ZmLdZFs7hgwmRp9k+iNmn9YjDUTF0aRyY3bQHTQmfudiQ1QHahh7ddrfw11Gw/J8gkI14LlqlzZSicwwcZlXbqP7KTuB02gNoTHxOS/PLkClErds0ZElA2BXT/Z8SLSO7v3+JWw+gblfw4Xd7rc3U+gI4N944yht9QgAUciO+sNhVDc+NNT4IDE7t
     ufoLicenseKey: QVYwelVqZi8vLy8vQUFBQUtIZmUwNjlPNEVqMGdBak1tQVdPbmtXRjZzL2VJQktISWROSkdhS1gydVRKdnlzNHM5RVI4TzVPRGU5TjFsUlNxMEsva2ptOFB2NURJRm9zbTA1S3V3V1JuU1ZzQ0dJNXBnVkdHUzRDSmhyMHp3U2IxTFJBeEsvMXdUczFoc2I4ZWJMZGhuakFxL2gwdGN2M3NXVXlqT2ZVOFVUaUlEMHlyRlNjckVKUG5Sd0dEYkd6Mko0c0xkRkxLY0JHeDdRSk5CdHRNZ0xuTml4OHlJUytad21jWnh6OFZFUW1tK3QzTU4vRmVrNjlBR2Z3ZnRBeUVmcGRxYjc1VENFMEIyVkF4V0VUaWpFenB5MHpmbkwxWmhsb1FLeVlaVHVGNkg0eEo5MklxTHc3eHBzZlYvcEUwdXBOSkp0WEg2WVJ4aFVmN0M2MENybEplN1R4NTRJR25rYWJNQklHZ3h4eE91WXQrczdXb3lyeEhSdk8=
     delayedInitialization: 0
     cameraFocusModeSetting: 2
@@ -23,8 +23,8 @@ MonoBehaviour:
     modelTargetRecoWhileExtendedTracked: 1
     shareRecordingsInITunes: 0
     logLevel: 0
-    version: 1.0.0
-    eulaAcceptedVersions: 
+    version: 11.4.4
+    eulaAcceptedVersions: '{"Values":["11.4"]}'
   database:
     disableModelExtraction: 0
   plugins:
@@ -47,7 +47,7 @@ MonoBehaviour:
     thirdPartyARCoreClientDetected: 0
   playmode:
     mRecordingPath: 
-    playModeType: 0
+    playModeType: 1
     mSimulatorInputActionAsset: {fileID: -944628639613478452, guid: eae7022f5cfd04e8189b1f372421b225, type: 3}
   webcam:
     renderTextureLayer: 30
